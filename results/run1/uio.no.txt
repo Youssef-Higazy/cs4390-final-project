@@ -1,0 +1,38 @@
+traceroute to uio.no (129.240.118.130), 30 hops max, 40 byte packets
+ 1  osync (192.168.1.1)  3.653 ms  2.046 ms  1.932 ms
+ 2  syn-142-254-131-189.inf.spectrum.com (142.254.131.189)  98.103 ms  13.357 ms  122.057 ms
+ 3  lag-61.hcr01mckntxwf.netops.charter.com (24.28.88.145)  92.041 ms  47.270 ms  57.008 ms
+ 4  lag-28.plantxmp01r.netops.charter.com (24.27.13.8)  123.620 ms  21.808 ms  24.042 ms
+ 5  lag-27.mcr11crtntxjt.netops.charter.com (24.175.36.177)  18.532 ms  26.074 ms  28.819 ms
+ 6  lag-37.rcr01dllatx37.netops.charter.com (66.68.195.54)  17.481 ms  13.026 ms
+    lag-38.rcr01dllatx37.netops.charter.com (66.68.195.68)  12.891 ms
+ 7  lag-414-10.dllstx976iw-bcr00.netops.charter.com (66.109.6.52)  18.933 ms
+    lag-14-10.dllstx976iw-bcr00.netops.charter.com (66.109.6.88)  44.466 ms
+    lag-414-10.dllstx976iw-bcr00.netops.charter.com (66.109.6.52)  31.542 ms
+ 8  lag-302.pr3.dfw10.netops.charter.com (209.18.43.77)  78.982 ms
+    lag-0.pr3.dfw10.netops.charter.com (66.109.5.121)  19.662 ms
+    lag-303.pr3.dfw10.netops.charter.com (66.109.3.31)  23.076 ms
+ 9  dls-b7-link.ip.twelve99.net (62.115.156.208)  23.642 ms  19.816 ms  17.345 ms
+10  dls-b23-link.ip.twelve99.net (62.115.138.65)  20.274 ms  58.112 ms  31.706 ms
+11  hou-bb4-link.ip.twelve99.net (62.115.143.52)  21.598 ms * *
+12  * * *
+13  ash-bb2-link.ip.twelve99.net (62.115.137.132)  53.374 ms
+    rest-bb1-link.ip.twelve99.net (62.115.138.70)  61.721 ms  51.306 ms
+14  ash-b2-link.ip.twelve99.net (62.115.123.123)  62.690 ms
+    ash-b2-link.ip.twelve99.net (62.115.138.190)  78.249 ms *
+15  nordunet-ic-309102.ip.twelve99-cust.net (213.248.85.174)  54.491 ms  45.451 ms  44.929 ms
+16  us-man2.nordu.net (109.105.97.142)  59.518 ms  54.793 ms  58.341 ms
+17  nl-ams.nordu.net (109.105.97.65)  131.833 ms  135.834 ms  135.426 ms
+18  dk-esbj.nordu.net (109.105.101.22)  141.361 ms  135.334 ms  135.963 ms
+19  no-stln.nordu.net (109.105.97.14)  144.227 ms  164.106 ms  174.172 ms
+20  stoleheia-gw.uninett.no (109.105.98.121)  144.673 ms  144.516 ms  143.932 ms
+21  hmg9-gw3.uninett.no (128.39.254.204)  145.954 ms  144.350 ms  145.044 ms
+22  ifi2-gw6.uninett.no (128.39.255.64)  144.281 ms  163.419 ms  148.930 ms
+23  uio-gw2.uio.no (128.39.46.59)  143.120 ms  145.603 ms  156.236 ms
+24  ojd-gw1.uio.no (129.240.24.203)  164.776 ms  147.105 ms  156.718 ms
+25  ga06-dc01-gw1.uio.no (129.240.25.176)  158.316 ms  145.605 ms  147.522 ms
+26  * * *
+27  * * *
+28  * * *
+29  * * *
+30  * * *

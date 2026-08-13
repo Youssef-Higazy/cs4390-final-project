@@ -1,0 +1,37 @@
+traceroute to unimelb.edu.au (43.245.41.62), 30 hops max, 40 byte packets
+ 1  osync (192.168.1.1)  6.231 ms  2.635 ms  2.126 ms
+ 2  syn-142-254-131-189.inf.spectrum.com (142.254.131.189)  19.480 ms  17.282 ms  23.837 ms
+ 3  lag-61.hcr01mckntxwf.netops.charter.com (24.28.88.145)  31.099 ms  25.118 ms  19.080 ms
+ 4  lag-28.plantxmp01r.netops.charter.com (24.27.13.8)  25.169 ms  28.886 ms  24.228 ms
+ 5  lag-27.mcr11crtntxjt.netops.charter.com (24.175.36.177)  18.589 ms  37.280 ms  39.033 ms
+ 6  lag-37.rcr01dllatx37.netops.charter.com (66.68.195.54)  22.175 ms
+    lag-38.rcr01dllatx37.netops.charter.com (66.68.195.68)  17.383 ms  35.842 ms
+ 7  lag-24-10.dllstx976iw-bcr00.netops.charter.com (66.109.1.216)  18.966 ms
+    lag-14-10.dllstx976iw-bcr00.netops.charter.com (66.109.6.88)  23.342 ms
+    lag-414-10.dllstx976iw-bcr00.netops.charter.com (66.109.6.52)  19.478 ms
+ 8  lag-302.pr3.dfw10.netops.charter.com (209.18.43.77)  17.671 ms
+    lag-0.pr3.dfw10.netops.charter.com (66.109.5.121)  28.169 ms  19.070 ms
+ 9  141.101.74.104 (141.101.74.104)  31.310 ms  15.269 ms  60.325 ms
+10  141.101.74.79 (141.101.74.79)  22.701 ms  27.009 ms  30.153 ms
+11  141.101.74.147 (141.101.74.147)  38.738 ms
+    141.101.74.125 (141.101.74.125)  27.558 ms
+    141.101.74.111 (141.101.74.111)  33.755 ms
+12  * * *
+13  * * *
+14  * * *
+15  * * *
+16  * * *
+17  * * *
+18  * * *
+19  * * *
+20  * * *
+21  * * *
+22  * * *
+23  * * *
+24  * * *
+25  * * *
+26  * * *
+27  * * *
+28  * * *
+29  * * *
+30  * * *

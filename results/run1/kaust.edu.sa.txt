@@ -1,0 +1,39 @@
+traceroute: Warning: kaust.edu.sa has multiple addresses; using 45.223.22.138
+traceroute to kaust.edu.sa (45.223.22.138), 30 hops max, 40 byte packets
+ 1  osync (192.168.1.1)  4.118 ms  2.033 ms  2.062 ms
+ 2  syn-142-254-131-189.inf.spectrum.com (142.254.131.189)  25.067 ms  53.460 ms  17.314 ms
+ 3  lag-61.hcr01mckntxwf.netops.charter.com (24.28.88.145)  104.990 ms  83.512 ms  14.359 ms
+ 4  lag-28.plantxmp01r.netops.charter.com (24.27.13.8)  20.047 ms  16.168 ms  82.722 ms
+ 5  lag-27.mcr11crtntxjt.netops.charter.com (24.175.36.177)  28.211 ms  70.496 ms  22.599 ms
+ 6  lag-37.rcr01dllatx37.netops.charter.com (66.68.195.54)  28.828 ms
+    lag-38.rcr01dllatx37.netops.charter.com (66.68.195.68)  21.769 ms  26.030 ms
+ 7  lag-414-10.dllstx976iw-bcr00.netops.charter.com (66.109.6.52)  66.174 ms
+    lag-14-10.dllstx976iw-bcr00.netops.charter.com (66.109.6.88)  16.245 ms  21.293 ms
+ 8  lag-401.tustca4200w-bcr00.netops.charter.com (66.109.5.228)  51.892 ms
+    lag-12.tustca4200w-bcr00.netops.charter.com (66.109.6.0)  48.193 ms  58.089 ms
+ 9  lag-801.pr2.lax00.netops.charter.com (66.109.5.247)  55.894 ms
+    lag-1.pr2.lax00.netops.charter.com (107.14.19.27)  56.513 ms  54.871 ms
+10  203.208.171.97 (203.208.171.97)  59.348 ms  69.968 ms  87.133 ms
+11  203.208.154.69 (203.208.154.69)  218.444 ms
+    203.208.182.77 (203.208.182.77)  236.997 ms
+    203.208.171.118 (203.208.171.118)  62.014 ms
+12  203.208.174.66 (203.208.174.66)  215.062 ms  265.767 ms  217.221 ms
+13  131.125.162.75 (131.125.162.75)  219.486 ms  245.426 ms
+    203.208.158.9 (203.208.158.9)  337.725 ms
+14  203.208.174.66 (203.208.174.66)  249.856 ms * *
+15  131.125.162.75 (131.125.162.75)  316.181 ms * *
+16  * * *
+17  * * *
+18  * * *
+19  * * *
+20  * * *
+21  * * *
+22  * * *
+23  * * *
+24  * * *
+25  * * *
+26  * * *
+27  * * *
+28  * * *
+29  * * *
+30  * * *

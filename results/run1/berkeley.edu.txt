@@ -1,0 +1,19 @@
+traceroute: Warning: berkeley.edu has multiple addresses; using 141.193.213.21
+traceroute to berkeley.edu (141.193.213.21), 30 hops max, 40 byte packets
+ 1  osync (192.168.1.1)  4.787 ms  2.304 ms  2.075 ms
+ 2  syn-142-254-131-189.inf.spectrum.com (142.254.131.189)  30.300 ms  74.786 ms  83.326 ms
+ 3  lag-61.hcr01mckntxwf.netops.charter.com (24.28.88.145)  25.698 ms  19.874 ms  24.337 ms
+ 4  lag-28.plantxmp01r.netops.charter.com (24.27.13.8)  13.515 ms  66.051 ms  31.307 ms
+ 5  lag-27.mcr11crtntxjt.netops.charter.com (24.175.36.177)  80.086 ms  19.979 ms  28.375 ms
+ 6  lag-37.rcr01dllatx37.netops.charter.com (66.68.195.54)  28.327 ms
+    lag-38.rcr01dllatx37.netops.charter.com (66.68.195.68)  63.029 ms  14.901 ms
+ 7  lag-14-10.dllstx976iw-bcr00.netops.charter.com (66.109.6.88)  38.480 ms
+    lag-414-10.dllstx976iw-bcr00.netops.charter.com (66.109.6.52)  20.750 ms  62.272 ms
+ 8  lag-303.pr3.dfw10.netops.charter.com (66.109.3.31)  23.444 ms
+    lag-0.pr3.dfw10.netops.charter.com (66.109.5.121)  28.280 ms  40.820 ms
+ 9  141.101.74.104 (141.101.74.104)  22.508 ms  14.755 ms  71.045 ms
+10  141.101.74.78 (141.101.74.78)  27.459 ms  12.895 ms  61.378 ms
+11  141.101.74.123 (141.101.74.123)  16.927 ms
+    141.101.74.121 (141.101.74.121)  18.021 ms
+    141.101.74.133 (141.101.74.133)  48.347 ms
+12  141.193.213.21 (141.193.213.21)  15.584 ms  41.586 ms  15.326 ms

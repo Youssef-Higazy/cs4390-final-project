@@ -1,0 +1,33 @@
+traceroute to cu.edu.eg (195.246.42.213), 30 hops max, 40 byte packets
+ 1  osync.lan (192.168.1.1)  6.058 ms  2.283 ms  2.835 ms
+ 2  syn-142-254-131-189.inf.spectrum.com (142.254.131.189)  37.401 ms  23.336 ms  18.061 ms
+ 3  lag-61.hcr01mckntxwf.netops.charter.com (24.28.88.145)  22.399 ms  25.304 ms  21.853 ms
+ 4  lag-28.plantxmp01r.netops.charter.com (24.27.13.8)  29.978 ms  26.865 ms  31.952 ms
+ 5  lag-27.mcr11crtntxjt.netops.charter.com (24.175.36.177)  46.821 ms  26.113 ms  22.648 ms
+ 6  lag-37.rcr01dllatx37.netops.charter.com (66.68.195.54)  26.643 ms
+    lag-38.rcr01dllatx37.netops.charter.com (66.68.195.68)  46.121 ms  32.468 ms
+ 7  lag-14-10.dllstx976iw-bcr00.netops.charter.com (66.109.6.88)  27.005 ms  21.541 ms
+    lag-24-10.dllstx976iw-bcr00.netops.charter.com (66.109.1.216)  40.328 ms
+ 8  ae19.edge1.dal2.sp.lumen.tech (4.68.38.57)  25.130 ms  17.115 ms  19.443 ms
+ 9  ae1.3101.edge1.mln2.neo.colt.net (171.75.9.51)  157.478 ms  140.452 ms  138.932 ms
+10  telecom-egy.edge1.milan2.level3.net (212.73.241.94)  177.808 ms  175.834 ms  177.067 ms
+11  * * *
+12  * * *
+13  * * *
+14  193.227.11.116 (193.227.11.116)  187.458 ms  187.149 ms  190.009 ms
+15  * * *
+16  * * *
+17  * * *
+18  * * *
+19  * * *
+20  * * *
+21  * * *
+22  * * *
+23  * * *
+24  * * *
+25  * * *
+26  * * *
+27  * * *
+28  * * *
+29  * * *
+30  * * *

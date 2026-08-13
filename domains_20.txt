@@ -1,0 +1,39 @@
+# CS 4390 Programming Project - the 20 university domains I traced.
+# I picked 20 out of the 100 on the handout list so that every region is
+# represented, since the whole point of Part I is to see how paths differ
+# depending on where in the world the destination is.
+# Blank lines and lines starting with # are ignored by the script.
+
+# --- North America (4) ---
+mit.edu
+stanford.edu
+berkeley.edu
+utoronto.ca
+
+# --- South America (3) ---
+usp.br
+uchile.cl
+uba.ar
+
+# --- Europe (4) ---
+ox.ac.uk
+ethz.ch
+tum.de
+uio.no
+
+# --- Africa (3) ---
+uct.ac.za
+uonbi.ac.ke
+cu.edu.eg
+
+# --- Middle East (2) ---
+tau.ac.il
+kaust.edu.sa
+
+# --- Asia (3) ---
+u-tokyo.ac.jp
+tsinghua.edu.cn
+iitb.ac.in
+
+# --- Oceania (1) ---
+unimelb.edu.au

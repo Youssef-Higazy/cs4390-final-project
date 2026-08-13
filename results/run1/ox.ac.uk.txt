@@ -1,0 +1,36 @@
+traceroute to ox.ac.uk (13.51.62.86), 30 hops max, 40 byte packets
+ 1  osync (192.168.1.1)  5.726 ms  2.677 ms  2.172 ms
+ 2  syn-142-254-131-189.inf.spectrum.com (142.254.131.189)  35.940 ms  38.969 ms  40.700 ms
+ 3  lag-61.hcr01mckntxwf.netops.charter.com (24.28.88.145)  70.698 ms  15.456 ms  15.112 ms
+ 4  lag-28.plantxmp01r.netops.charter.com (24.27.13.8)  20.903 ms  37.268 ms  17.765 ms
+ 5  lag-27.mcr11crtntxjt.netops.charter.com (24.175.36.177)  22.501 ms  40.671 ms  32.080 ms
+ 6  lag-38.rcr01dllatx37.netops.charter.com (66.68.195.68)  49.108 ms
+    lag-37.rcr01dllatx37.netops.charter.com (66.68.195.54)  17.424 ms  25.589 ms
+ 7  lag-14-10.dllstx976iw-bcr00.netops.charter.com (66.109.6.88)  28.013 ms
+    lag-414-10.dllstx976iw-bcr00.netops.charter.com (66.109.6.52)  93.601 ms
+    lag-24-10.dllstx976iw-bcr00.netops.charter.com (66.109.1.216)  26.497 ms
+ 8  lag-0.pr3.dfw10.netops.charter.com (66.109.5.121)  62.360 ms
+    lag-303.pr3.dfw10.netops.charter.com (66.109.3.31)  33.823 ms
+    lag-302.pr3.dfw10.netops.charter.com (209.18.43.77)  16.152 ms
+ 9  ae3.cr7-dal3.ip4.gtt.net (208.116.212.9)  30.948 ms  39.754 ms  16.096 ms
+10  ae0.cr6-lon1.ip4.gtt.net (213.200.113.34)  119.620 ms  121.269 ms  116.767 ms
+11  * * *
+12  * * *
+13  * * *
+14  * * *
+15  * * *
+16  * * *
+17  * * *
+18  * * *
+19  * * *
+20  * * *
+21  * * *
+22  * * *
+23  * * *
+24  * * *
+25  * * *
+26  * * *
+27  * * *
+28  * * *
+29  * * *
+30  * * *

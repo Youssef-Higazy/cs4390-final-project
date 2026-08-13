@@ -1,102 +1,81 @@
 #!/bin/bash
 #
-# CS 4390 Computer Networks - Programming Project, Part I
-# Script that runs traceroute against the 20 university domains.
+# CS 4390 Computer Networks - Programming Project
+# Part I: run traceroute against my 20 university domains
+#
+# Youssef Higazy
 #
 # Usage:
-#     ./part1_run_traceroutes.sh morning
-#     ./part1_run_traceroutes.sh evening
+#     bash part1_run_traceroutes.sh run1
+#     bash part1_run_traceroutes.sh run2
 #
-# The argument is just a label for the run. Question 5 asks us to run the
-# script again at a different time of day, so I keep each run in its own
-# folder (results/morning, results/evening) instead of overwriting.
-#
-# Each domain gets its own log file so the analyzer script can parse them
-# one at a time. I also keep one combined log, which is what I screenshot.
+# The word after the script name is just a label so the two runs go in
+# different folders. Question 5 says to run it again at a different time of
+# day, and I did not want the second run to overwrite the first one.
 
-LABEL="${1:-run1}"
-DOMAIN_FILE="domains_20.txt"
+
+# The label. If I forget to type one, just call it run1.
+LABEL=$1
+if [ "$LABEL" = "" ]; then
+    LABEL="run1"
+fi
+
+# Where the logs go
 OUTDIR="results/$LABEL"
+mkdir -p $OUTDIR
 
-# macOS keeps traceroute in /usr/sbin, which is not always on a normal
-# user's PATH, so look there first and fall back to whatever is on PATH.
-if [ -x /usr/sbin/traceroute ]; then
-    TRACEROUTE=/usr/sbin/traceroute
-else
-    TRACEROUTE=$(command -v traceroute)
-fi
+# On my Mac traceroute is in /usr/sbin and that folder is not on my PATH,
+# so I just write out the full path.
+TRACEROUTE="/usr/sbin/traceroute"
 
-if [ -z "$TRACEROUTE" ]; then
-    echo "ERROR: could not find the traceroute binary on this machine."
-    exit 1
-fi
+# The flags I used:
+#   -m 30   give up after 30 hops
+#   -q 3    send 3 probes per hop (this is what the textbook says traceroute
+#           does, and it is why you see 3 times on each line)
+#   -w 2    only wait 2 seconds for a reply, otherwise one silent router
+#           makes the whole thing take forever
+FLAGS="-m 30 -q 3 -w 2"
 
-if [ ! -f "$DOMAIN_FILE" ]; then
-    echo "ERROR: $DOMAIN_FILE not found. Run this script from the folder that contains it."
-    exit 1
-fi
 
-mkdir -p "$OUTDIR"
-COMBINED="$OUTDIR/_all_traceroutes.txt"
-: > "$COMBINED"          # truncate the combined log if it already exists
+echo "Run label: $LABEL"
+echo "Started:   $(date)"
+echo ""
 
-# Options I used and why:
-#   -m 30   stop after 30 hops (this is also the default, but I set it
-#           explicitly so the max hop count is the same on every run)
-#   -q 3    3 probes per TTL value, which is what the textbook describes
-#           traceroute doing (Kurose & Ross, Section 1.4.3)
-#   -w 2    wait at most 2 seconds for a reply before printing a '*',
-#           otherwise a single filtered router stalls the whole run
-TR_OPTS="-m 30 -q 3 -w 2"
+# Save the start time to a file. Question 5 is about time of day so I wanted
+# the timestamp written down instead of trying to remember it later.
+echo "label=$LABEL" > $OUTDIR/_run_info.txt
+echo "started=$(date)" >> $OUTDIR/_run_info.txt
 
-echo "Run label : $LABEL"
-echo "Started   : $(date)"
-echo "Binary    : $TRACEROUTE $TR_OPTS"
-echo "Output    : $OUTDIR/"
-echo
 
-# Save the start time in a small metadata file. Question 5 is about time of
-# day, so I want the timestamp recorded rather than relying on my memory.
-{
-    echo "label=$LABEL"
-    echo "started=$(date)"
-    echo "timezone=$(date +%Z)"
-    echo "command=$TRACEROUTE $TR_OPTS"
-} > "$OUTDIR/_run_info.txt"
+COUNT=0
 
-count=0
-# The "|| [ -n "$line" ]" is important. If the domain file does not end with a
-# newline character, plain `read` returns false on the very last line and that
-# domain gets silently skipped - which is exactly how I lost one of my 20 on
-# the first run. This keeps the final line even without a trailing newline.
-while read -r line || [ -n "$line" ]; do
-    # strip comments and blank lines out of the domain file
-    domain=$(echo "$line" | sed 's/#.*//' | tr -d '[:space:]')
-    [ -z "$domain" ] && continue
+# Read the domains out of the file.
+#   grep -v "^#"  throws away my comment lines
+#   grep -v "^$"  throws away blank lines
+# Using a for loop over $(cat ...) instead of "while read" because while read
+# skipped my very last domain the first time I ran this - turns out it drops
+# the last line if the file does not end with a newline. This way is simpler
+# and does not have that problem.
+for DOMAIN in $(cat domains_20.txt | grep -v "^#" | grep -v "^$"); do
 
-    count=$((count + 1))
+    COUNT=$((COUNT + 1))
+
     echo "=========================================================="
-    echo "[$count] traceroute to $domain   ($(date +%H:%M:%S))"
+    echo "[$COUNT] traceroute to $DOMAIN   ($(date +%H:%M:%S))"
     echo "=========================================================="
 
-    # tee lets me watch it live in the terminal (good for the screenshots)
-    # while still saving a copy for the analyzer.
-    # 2>&1 is needed because traceroute writes "unknown host" errors to stderr,
-    # and question 3 asks about domains that were not reachable.
-    "$TRACEROUTE" $TR_OPTS "$domain" 2>&1 | tee "$OUTDIR/$domain.txt"
+    # tee shows it on screen (good for my screenshots) and saves it to a file
+    # at the same time.
+    # The 2>&1 is important! If the domain name does not resolve, traceroute
+    # prints "unknown host" to stderr, and without this it would not end up in
+    # my log file. Question 3 asks about unreachable domains so I need it.
+    $TRACEROUTE $FLAGS $DOMAIN 2>&1 | tee $OUTDIR/$DOMAIN.txt
 
-    # append the same thing to the combined log with a header
-    {
-        echo "=========================================================="
-        echo "[$count] traceroute to $domain   ($(date +%H:%M:%S))"
-        echo "=========================================================="
-        cat "$OUTDIR/$domain.txt"
-        echo
-    } >> "$COMBINED"
+    echo ""
+done
 
-    echo
-done < "$DOMAIN_FILE"
 
-echo "Finished  : $(date)"
-echo "Traced $count domains. Logs are in $OUTDIR/"
+echo "Finished: $(date)"
+echo "Traced $COUNT domains. Logs are in $OUTDIR/"
+echo ""
 echo "Now run:  python3 part1_analyze.py $LABEL"

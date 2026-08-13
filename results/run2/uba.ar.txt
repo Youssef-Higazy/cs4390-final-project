@@ -1,0 +1,36 @@
+traceroute to uba.ar (157.92.5.15), 30 hops max, 40 byte packets
+ 1  osync.lan (192.168.1.1)  4.011 ms  2.336 ms  2.798 ms
+ 2  syn-142-254-131-189.inf.spectrum.com (142.254.131.189)  17.123 ms  21.654 ms  10.200 ms
+ 3  lag-61.hcr01mckntxwf.netops.charter.com (24.28.88.145)  54.222 ms  38.308 ms  16.160 ms
+ 4  lag-28.plantxmp01r.netops.charter.com (24.27.13.8)  15.783 ms  12.782 ms  27.580 ms
+ 5  lag-27.mcr11crtntxjt.netops.charter.com (24.175.36.177)  18.216 ms  14.929 ms  44.909 ms
+ 6  lag-37.rcr01dllatx37.netops.charter.com (66.68.195.54)  27.665 ms  22.369 ms
+    lag-38.rcr01dllatx37.netops.charter.com (66.68.195.68)  25.239 ms
+ 7  lag-14-10.dllstx976iw-bcr00.netops.charter.com (66.109.6.88)  16.095 ms
+    lag-414-10.dllstx976iw-bcr00.netops.charter.com (66.109.6.52)  30.128 ms
+    lag-14-10.dllstx976iw-bcr00.netops.charter.com (66.109.6.88)  18.121 ms
+ 8  lag-0.pr3.dfw10.netops.charter.com (66.109.5.121)  19.281 ms
+    lag-302.pr3.dfw10.netops.charter.com (209.18.43.77)  24.934 ms
+    lag-303.pr3.dfw10.netops.charter.com (66.109.3.31)  38.120 ms
+ 9  63.125.136.241 (63.125.136.241)  65.737 ms  63.133 ms  28.748 ms
+10  * * *
+11  amxargentinas.a.customer.alter.net (65.192.30.106)  195.640 ms  184.606 ms  220.658 ms
+12  * * *
+13  * * *
+14  * * *
+15  * * *
+16  * * *
+17  * * *
+18  * * *
+19  * * *
+20  * * *
+21  * * *
+22  * * *
+23  * * *
+24  * * *
+25  * * *
+26  * * *
+27  * * *
+28  * * *
+29  * * *
+30  * * *

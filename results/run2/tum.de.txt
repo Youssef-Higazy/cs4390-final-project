@@ -1,0 +1,21 @@
+traceroute to tum.de (129.187.254.228), 30 hops max, 40 byte packets
+ 1  osync.lan (192.168.1.1)  3.145 ms  5.307 ms  3.383 ms
+ 2  syn-142-254-131-189.inf.spectrum.com (142.254.131.189)  18.667 ms  12.823 ms  23.542 ms
+ 3  lag-61.hcr01mckntxwf.netops.charter.com (24.28.88.145)  17.894 ms  21.214 ms  23.473 ms
+ 4  lag-28.plantxmp01r.netops.charter.com (24.27.13.8)  23.393 ms  23.729 ms  24.288 ms
+ 5  lag-27.mcr11crtntxjt.netops.charter.com (24.175.36.177)  21.617 ms  23.677 ms  24.322 ms
+ 6  lag-38.rcr01dllatx37.netops.charter.com (66.68.195.68)  23.190 ms
+    lag-37.rcr01dllatx37.netops.charter.com (66.68.195.54)  21.856 ms  21.069 ms
+ 7  lag-414-10.dllstx976iw-bcr00.netops.charter.com (66.109.6.52)  28.775 ms  46.523 ms
+    lag-14-10.dllstx976iw-bcr00.netops.charter.com (66.109.6.88)  155.976 ms
+ 8  ae19.edge1.dal2.sp.lumen.tech (4.68.38.57)  20.048 ms  31.749 ms  28.520 ms
+ 9  ae1.3122.edge9.frf1.neo.colt.net (171.75.10.131)  138.575 ms  147.881 ms  163.916 ms
+10  verein-zur.edge9.frankfurt1.level3.net (62.67.67.154)  143.477 ms  142.415 ms  135.375 ms
+11  cr-gar3-iflag3-0.x-win.dfn.de (188.1.145.138)  151.489 ms  149.925 ms  143.823 ms
+12  kr-gar188-4.x-win.dfn.de (188.1.37.90)  141.665 ms  154.853 ms  153.445 ms
+13  rehyb.eu (129.187.254.228)  141.435 ms  139.585 ms  142.017 ms
+14  f5slb4.lrz.de (129.187.255.244)  1308.237 ms !H * *
+15  * f5slb4.lrz.de (129.187.255.244)  265.754 ms !H *
+16  * * f5slb4.lrz.de (129.187.255.244)  329.453 ms !H
+17  * * *
+18  f5slb4.lrz.de (129.187.255.244)  1282.031 ms !H  1670.795 ms !H *

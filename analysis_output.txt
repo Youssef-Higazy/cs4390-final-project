@@ -1,0 +1,261 @@
+
+========================================================================
+RUN 'run1' - 20 domains traced
+========================================================================
+  label=run1
+  started=Wed Aug 12 05:48:22 CDT 2026
+
+DOMAIN               RESOLVED IP      HOPS     REACHED?  
+------------------------------------------------------------
+berkeley.edu         141.193.213.21   12       yes       
+cu.edu.eg            195.246.42.213   14       NO        
+ethz.ch              129.132.19.216   13       NO        
+iitb.ac.in           103.21.124.133   15       NO        
+kaust.edu.sa         45.223.22.138    15       NO        
+mit.edu              184.86.162.119   11       NO        
+ox.ac.uk             13.51.62.86      10       NO        
+stanford.edu         171.67.215.200   16       yes       
+tau.ac.il            159.60.138.158   9        NO        
+tsinghua.edu.cn      (no DNS)         -        NO        
+tum.de               129.187.254.228  13       yes       
+u-tokyo.ac.jp        (no DNS)         -        NO        
+uba.ar               157.92.5.15      11       NO        
+uchile.cl            200.89.76.36     12       NO        
+uct.ac.za            137.158.159.192  18       NO        
+uio.no               129.240.118.130  25       NO        
+unimelb.edu.au       43.245.41.62     11       NO        
+uonbi.ac.ke          41.204.161.206   13       NO        
+usp.br               200.144.235.134  15       NO        
+utoronto.ca          23.185.0.1       8        NO        
+
+========================================================================
+Q1. The 10 most visited routers
+========================================================================
+RANK   ROUTER IP          PATHS    APPEARS ON
+------------------------------------------------------------------------
+1      24.27.13.8         18       berkeley.edu, cu.edu.eg, ethz.ch, iitb.ac.in ...
+2      142.254.131.189    18       berkeley.edu, cu.edu.eg, ethz.ch, iitb.ac.in ...
+3      24.175.36.177      18       berkeley.edu, cu.edu.eg, ethz.ch, iitb.ac.in ...
+4      192.168.1.1        18       berkeley.edu, cu.edu.eg, ethz.ch, iitb.ac.in ...
+5      24.28.88.145       18       berkeley.edu, cu.edu.eg, ethz.ch, iitb.ac.in ...
+6      66.68.195.54       18       berkeley.edu, cu.edu.eg, ethz.ch, iitb.ac.in ...
+7      66.68.195.68       17       berkeley.edu, cu.edu.eg, ethz.ch, iitb.ac.in ...
+8      66.109.6.52        15       berkeley.edu, ethz.ch, iitb.ac.in, kaust.edu.sa ...
+9      66.109.6.88        13       berkeley.edu, cu.edu.eg, ethz.ch, kaust.edu.sa ...
+10     66.109.1.216       11       cu.edu.eg, iitb.ac.in, mit.edu, ox.ac.uk ...
+
+========================================================================
+Q2. Which path had the most hops?
+========================================================================
+  Longest COMPLETE path: stanford.edu (171.67.215.200) with 16 hops
+  Deepest probe overall : cu.edu.eg reached TTL 30 before the run stopped
+
+  Full ranking by hop count:
+    uio.no               25   <- incomplete, destination never answered
+    uct.ac.za            18   <- incomplete, destination never answered
+    stanford.edu         16
+    iitb.ac.in           15   <- incomplete, destination never answered
+    kaust.edu.sa         15   <- incomplete, destination never answered
+    usp.br               15   <- incomplete, destination never answered
+    cu.edu.eg            14   <- incomplete, destination never answered
+    ethz.ch              13   <- incomplete, destination never answered
+    tum.de               13
+    uonbi.ac.ke          13   <- incomplete, destination never answered
+    berkeley.edu         12
+    uchile.cl            12   <- incomplete, destination never answered
+    mit.edu              11   <- incomplete, destination never answered
+    uba.ar               11   <- incomplete, destination never answered
+    unimelb.edu.au       11   <- incomplete, destination never answered
+    ox.ac.uk             10   <- incomplete, destination never answered
+    tau.ac.il             9   <- incomplete, destination never answered
+    utoronto.ca           8   <- incomplete, destination never answered
+    tsinghua.edu.cn       0   <- incomplete, destination never answered
+    u-tokyo.ac.jp         0   <- incomplete, destination never answered
+
+========================================================================
+Q3. How many of the 20 domains were not reachable?
+========================================================================
+  Unreachable: 17 of 20
+
+  - cu.edu.eg            probes stopped being answered after hop 14; the last 16 hops returned only '*'
+  - ethz.ch              probes stopped being answered after hop 13; the last 17 hops returned only '*'
+  - iitb.ac.in           probes stopped being answered after hop 15; the last 15 hops returned only '*'
+  - kaust.edu.sa         probes stopped being answered after hop 15; the last 15 hops returned only '*'
+  - mit.edu              probes stopped being answered after hop 11; the last 19 hops returned only '*'
+  - ox.ac.uk             probes stopped being answered after hop 10; the last 20 hops returned only '*'
+  - tau.ac.il            probes stopped being answered after hop 9; the last 21 hops returned only '*'
+  - tsinghua.edu.cn      DNS lookup failed - the hostname never resolved to an IP address
+  - u-tokyo.ac.jp        DNS lookup failed - the hostname never resolved to an IP address
+  - uba.ar               probes stopped being answered after hop 11; the last 19 hops returned only '*'
+  - uchile.cl            probes stopped being answered after hop 12; the last 18 hops returned only '*'
+  - uct.ac.za            probes stopped being answered after hop 18; the last 12 hops returned only '*'
+  - uio.no               probes stopped being answered after hop 25; the last 5 hops returned only '*'
+  - unimelb.edu.au       probes stopped being answered after hop 11; the last 19 hops returned only '*'
+  - uonbi.ac.ke          probes stopped being answered after hop 13; the last 17 hops returned only '*'
+  - usp.br               probes stopped being answered after hop 15; the last 15 hops returned only '*'
+  - utoronto.ca          probes stopped being answered after hop 8; the last 22 hops returned only '*'
+
+========================================================================
+Q4. Average number of hops across all paths
+========================================================================
+  Average over the 3 COMPLETE paths          : 13.67 hops
+  Average over all 18 paths that got a reply  : 13.39 hops
+
+  (I report both because averaging in a path that died at hop 12 and
+   never arrived would understate the real distance to that destination.)
+
+========================================================================
+RUN 'run2' - 20 domains traced
+========================================================================
+  label=run2
+  started=Wed Aug 12 18:58:12 CDT 2026
+
+DOMAIN               RESOLVED IP      HOPS     REACHED?  
+------------------------------------------------------------
+berkeley.edu         141.193.213.20   12       yes       
+cu.edu.eg            195.246.42.213   14       NO        
+ethz.ch              129.132.19.216   13       NO        
+iitb.ac.in           103.21.124.133   15       NO        
+kaust.edu.sa         45.223.20.138    13       NO        
+mit.edu              184.86.162.119   9        NO        
+ox.ac.uk             13.51.62.86      10       NO        
+stanford.edu         171.67.215.200   16       yes       
+tau.ac.il            159.60.138.158   9        NO        
+tsinghua.edu.cn      (no DNS)         -        NO        
+tum.de               129.187.254.228  13       yes       
+u-tokyo.ac.jp        (no DNS)         -        NO        
+uba.ar               157.92.5.15      11       NO        
+uchile.cl            200.89.76.36     12       NO        
+uct.ac.za            137.158.159.192  18       NO        
+uio.no               129.240.118.130  25       NO        
+unimelb.edu.au       43.245.41.62     11       NO        
+uonbi.ac.ke          41.204.161.206   13       NO        
+usp.br               200.144.235.134  15       NO        
+utoronto.ca          23.185.0.1       8        NO        
+
+========================================================================
+Q1. The 10 most visited routers
+========================================================================
+RANK   ROUTER IP          PATHS    APPEARS ON
+------------------------------------------------------------------------
+1      24.27.13.8         18       berkeley.edu, cu.edu.eg, ethz.ch, iitb.ac.in ...
+2      142.254.131.189    18       berkeley.edu, cu.edu.eg, ethz.ch, iitb.ac.in ...
+3      66.68.195.68       18       berkeley.edu, cu.edu.eg, ethz.ch, iitb.ac.in ...
+4      24.175.36.177      18       berkeley.edu, cu.edu.eg, ethz.ch, iitb.ac.in ...
+5      192.168.1.1        18       berkeley.edu, cu.edu.eg, ethz.ch, iitb.ac.in ...
+6      24.28.88.145       18       berkeley.edu, cu.edu.eg, ethz.ch, iitb.ac.in ...
+7      66.68.195.54       18       berkeley.edu, cu.edu.eg, ethz.ch, iitb.ac.in ...
+8      66.109.6.88        15       berkeley.edu, cu.edu.eg, ethz.ch, iitb.ac.in ...
+9      66.109.3.31        13       berkeley.edu, iitb.ac.in, kaust.edu.sa, mit.edu ...
+10     66.109.1.216       13       berkeley.edu, cu.edu.eg, ethz.ch, iitb.ac.in ...
+
+========================================================================
+Q2. Which path had the most hops?
+========================================================================
+  Longest COMPLETE path: stanford.edu (171.67.215.200) with 16 hops
+  Deepest probe overall : cu.edu.eg reached TTL 30 before the run stopped
+
+  Full ranking by hop count:
+    uio.no               25   <- incomplete, destination never answered
+    uct.ac.za            18   <- incomplete, destination never answered
+    stanford.edu         16
+    iitb.ac.in           15   <- incomplete, destination never answered
+    usp.br               15   <- incomplete, destination never answered
+    cu.edu.eg            14   <- incomplete, destination never answered
+    ethz.ch              13   <- incomplete, destination never answered
+    kaust.edu.sa         13   <- incomplete, destination never answered
+    tum.de               13
+    uonbi.ac.ke          13   <- incomplete, destination never answered
+    berkeley.edu         12
+    uchile.cl            12   <- incomplete, destination never answered
+    uba.ar               11   <- incomplete, destination never answered
+    unimelb.edu.au       11   <- incomplete, destination never answered
+    ox.ac.uk             10   <- incomplete, destination never answered
+    mit.edu               9   <- incomplete, destination never answered
+    tau.ac.il             9   <- incomplete, destination never answered
+    utoronto.ca           8   <- incomplete, destination never answered
+    tsinghua.edu.cn       0   <- incomplete, destination never answered
+    u-tokyo.ac.jp         0   <- incomplete, destination never answered
+
+========================================================================
+Q3. How many of the 20 domains were not reachable?
+========================================================================
+  Unreachable: 17 of 20
+
+  - cu.edu.eg            probes stopped being answered after hop 14; the last 16 hops returned only '*'
+  - ethz.ch              probes stopped being answered after hop 13; the last 17 hops returned only '*'
+  - iitb.ac.in           probes stopped being answered after hop 15; the last 15 hops returned only '*'
+  - kaust.edu.sa         probes stopped being answered after hop 13; the last 17 hops returned only '*'
+  - mit.edu              probes stopped being answered after hop 9; the last 21 hops returned only '*'
+  - ox.ac.uk             probes stopped being answered after hop 10; the last 20 hops returned only '*'
+  - tau.ac.il            probes stopped being answered after hop 9; the last 21 hops returned only '*'
+  - tsinghua.edu.cn      DNS lookup failed - the hostname never resolved to an IP address
+  - u-tokyo.ac.jp        DNS lookup failed - the hostname never resolved to an IP address
+  - uba.ar               probes stopped being answered after hop 11; the last 19 hops returned only '*'
+  - uchile.cl            probes stopped being answered after hop 12; the last 18 hops returned only '*'
+  - uct.ac.za            probes stopped being answered after hop 18; the last 12 hops returned only '*'
+  - uio.no               probes stopped being answered after hop 25; the last 5 hops returned only '*'
+  - unimelb.edu.au       probes stopped being answered after hop 11; the last 19 hops returned only '*'
+  - uonbi.ac.ke          probes stopped being answered after hop 13; the last 17 hops returned only '*'
+  - usp.br               probes stopped being answered after hop 15; the last 15 hops returned only '*'
+  - utoronto.ca          probes stopped being answered after hop 8; the last 22 hops returned only '*'
+
+========================================================================
+Q4. Average number of hops across all paths
+========================================================================
+  Average over the 3 COMPLETE paths          : 13.67 hops
+  Average over all 18 paths that got a reply  : 13.17 hops
+
+  (I report both because averaging in a path that died at hop 12 and
+   never arrived would understate the real distance to that destination.)
+
+========================================================================
+Q5. Comparing run 'run1' with run 'run2'
+========================================================================
+  Reachable    : run1 = 3/20,  run2 = 3/20
+  Avg hops     : run1 = 13.67,  run2 = 13.67
+
+DOMAIN               run1       run2       HOP DELTA    PATH
+------------------------------------------------------------------------
+berkeley.edu         12         12         0            CHANGED
+cu.edu.eg            14         14         0            same
+ethz.ch              13         13         0            CHANGED
+iitb.ac.in           15         15         0            CHANGED
+kaust.edu.sa         15         13         -2           CHANGED
+mit.edu              11         9          -2           CHANGED
+ox.ac.uk             10         10         0            CHANGED
+stanford.edu         16         16         0            CHANGED
+tau.ac.il            9          9          0            CHANGED
+tsinghua.edu.cn      -          -          n/a          no path either run
+tum.de               13         13         0            CHANGED
+u-tokyo.ac.jp        -          -          n/a          no path either run
+uba.ar               11         11         0            same
+uchile.cl            12         12         0            CHANGED
+uct.ac.za            18         18         0            CHANGED
+uio.no               25         25         0            CHANGED
+unimelb.edu.au       11         11         0            CHANGED
+uonbi.ac.ke          13         13         0            CHANGED
+usp.br               15         15         0            CHANGED
+utoronto.ca          8          8          0            CHANGED
+
+  16 of 20 paths visited a different set of routers between the two runs.
+  (Hops where the same routers answered in a different order do NOT
+   count as changed - that is just load balancing, not a new path.)
+  Routers seen only in 'run1': 21
+  Routers seen only in 'run2': 14
+  Routers seen in both runs   : 81
+
+  Example of a path that changed - berkeley.edu:
+    hop 1   192.168.1.1                  192.168.1.1                 
+    hop 2   142.254.131.189              142.254.131.189             
+    hop 3   24.28.88.145                 24.28.88.145                
+    hop 4   24.27.13.8                   24.27.13.8                  
+    hop 5   24.175.36.177                24.175.36.177               
+    hop 6   66.68.195.54/66.68.195.68    66.68.195.54/66.68.195.68   
+    hop 7   66.109.6.52/66.109.6.88      66.109.1.216/66.109.6.88      <---
+    hop 8   66.109.3.31/66.109.5.121     209.18.43.77/66.109.3.31/66.109.5.121  <---
+    hop 9   141.101.74.104               141.101.74.104              
+    hop 10  141.101.74.78                141.101.74.78/141.101.74.79   <---
+    hop 11  141.101.74.121/141.101.74.123/141.101.74.133 141.101.74.119/141.101.74.123/141.101.74.125  <---
+    hop 12  141.193.213.21               141.193.213.20                <---
+
